@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data, results and logs of the experiments
+data/
+output/
+log*.txt
+.lock_*
